@@ -1,0 +1,1 @@
+Vendor-related tables and services (profiles, docs, payouts).

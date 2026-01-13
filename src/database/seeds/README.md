@@ -1,0 +1,1 @@
+Master data seeders (categories, roles, etc.).

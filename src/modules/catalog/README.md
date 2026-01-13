@@ -1,0 +1,1 @@
+Catalog: super_categories, products, inventory.
